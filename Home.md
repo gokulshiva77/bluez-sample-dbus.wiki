@@ -451,3 +451,7 @@ When contributing to this project:
 - **D-Bus connection failed**: Verify BlueZ service is running (`systemctl status bluetooth`)
 - **Device not found**: Check if Bluetooth adapter is enabled and visible
 - **Pairing failures**: Verify agent is properly registered and device is in pairing mode
+
+## References
+* [SDBUS C++](https://github.com/Kistler-Group/sdbus-cpp/blob/master/docs/using-sdbus-c%2B%2B.md)
+* [Bluez](https://github.com/bluez/bluez)
